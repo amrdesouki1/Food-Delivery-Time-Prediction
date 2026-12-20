@@ -50,7 +50,6 @@ def load_example(example):
 
 
 st.title("🛵 Food Delivery Time Prediction")
-st.markdown("أدخل بيانات الطلب الحالية (بدون `Average_Speed_kmph`) لحساب زمن التوصيل المتوقع.")
 
 col1, col2, col3 = st.columns(3)
 with col1:
@@ -76,9 +75,9 @@ if st.button("Predict Delivery Time", type="primary"):
     start = time.perf_counter()
 
     if prep_time is None or prep_time < 0:
-        st.error("Preparation_Time_Min لازم يكون رقم أكبر من أو يساوي 0.")
+        st.error("Preparation_Time_Min should be > 0 ")
     elif distance is None or distance <= 0:
-        st.error("Road_Distance_km لازم يكون أكبر من 0.")
+        st.error("Road_Distance_km > 0 ")
     else:
         input_df = pd.DataFrame([
             {
@@ -104,5 +103,5 @@ if st.button("Predict Delivery Time", type="primary"):
         )
 
         r1, r2 = st.columns(2)
-        r1.metric("Predicted Time_taken_min", f"{pred:.2f} دقيقة")
+        r1.metric("Predicted Time_taken_min", f"{pred:.2f} min ")
         r2.metric("Inference Latency", f"{latency_ms:.1f} ms")
