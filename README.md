@@ -2,7 +2,7 @@
 
 An end-to-end machine learning deployment project that predicts food delivery duration (`Time_taken_min`) at order placement time using pre-order operational features.
 
-- **GitHub Repository:** https://github.com/ahmedabdelhady100/Food-Delivery-Time-Prediction
+- **GitHub Repository:** https://github.com/amrdesouki1/Food-Delivery-Time-Prediction
 - **Live Cloud Demo:** Hosted on Streamlit Community Cloud (https://food-delivery-time-prediction-mcrjuqmukuappbjw2tqncsf.streamlit.app/)
 
 ---
@@ -97,7 +97,7 @@ Once running, open `http://localhost:8501` in your browser.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/ahmedabdelhady100/Food-Delivery-Time-Prediction.git](https://github.com/ahmedabdelhady100/Food-Delivery-Time-Prediction.git)
+   git clone https://github.com/amrdesouki1/Food-Delivery-Time-Prediction.git
    cd Food-Delivery-Time-Prediction
    ```
 
