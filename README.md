@@ -84,6 +84,13 @@ Food-Delivery-Time-Prediction/
 ├── .gitignore                          # Ignored cache and OS files
 └── README.md                           # Project documentation
 ```
+### Option 1: Run the Prebuilt Image from Docker Hub
+
+```bash
+docker run -d --name delivery_app -p 8501:8501 amrdesouki/delivery-time-streamlit:latest
+```
+
+Once running, open `http://localhost:8501` in your browser.
 
 ---
 ### Option 2: Build and Run from Source
